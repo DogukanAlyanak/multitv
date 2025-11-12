@@ -1,0 +1,14 @@
+{
+    "streams": [
+        "https://www.youtube.com/live/rD3bKBMXKKY?si=4EYBpm9b4nRpz9ka", // trt
+        "https://www.youtube.com/live/WiAzUFeV37M?si=qsTLrrOhk0CNMD2H", // halk
+        "https://www.youtube.com/live/pqq5c6k70kk?si=RaiPXzPEFWJW3Y5A", // ntv
+        "https://www.youtube.com/live/6N8_r2uwLEc?si=Le8YObpIAdsIEwan", // cnn turk
+        "https://www.youtube.com/live/YAsY48Ipkbo?si=hfS4volRWV1I5Vyf", // krt
+        "https://www.youtube.com/live/ztmY_cCtUl0?si=sXOxZ4hte6sEtjW-", // szc
+        "https://www.youtube.com/live/nmY9i63t6qo?si=brrh9-8-LbMscJ2F", // a haber
+        "https://www.youtube.com/live/hHSmBJk6w0c?si=7MByi13WKb3BtDDL",
+        "https://www.youtube.com/live/TsB0xYOH0AU?si=nAmsDI61ZziZAfv4", // tgrt
+        "https://www.youtube.com/live/aJ1EqLQVFeg?si=g2wvoxpiDMpuoVHV"  // haberturk
+    ]
+}
